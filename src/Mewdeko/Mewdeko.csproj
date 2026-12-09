@@ -117,9 +117,9 @@
     <PackageReference Include="PokeApiNet" Version="4.1.0"/>
     <PackageReference Include="QRCoder" Version="1.8.1"/>
     <PackageReference Include="Scrutor" Version="7.0.0"/>
-    <PackageReference Include="Serilog" Version="4.4.0"/>
-    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1"/>
-    <PackageReference Include="Serilog.Sinks.Seq" Version="9.1.0"/>
+    <PackageReference Include="Serilog" Version="4.4.2"/>
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2"/>
+    <PackageReference Include="Serilog.Sinks.Seq" Version="9.2.0"/>
     <PackageReference Include="ServiceCollectionExtensions" Version="1.0.2"/>
     <PackageReference Include="SkiaSharp" Version="4.154.0"/>
     <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.154.0"/>
