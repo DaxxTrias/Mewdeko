@@ -51,7 +51,7 @@
     <PackageReference Include="FluentMigrator" Version="8.0.1"/>
     <PackageReference Include="Google.Cloud.Vision.V1" Version="3.8.0"/>
     <PackageReference Include="GroqApiLibrary" Version="2.5.0"/>
-    <PackageReference Include="HarfBuzzSharp" Version="14.2.1.400"/>
+    <PackageReference Include="HarfBuzzSharp" Version="15.0.0.100"/>
     <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.2.1.400"/>
     <PackageReference Include="HtmlAgilityPack" Version="1.13.1"/>
     <PackageReference Include="IF.Lastfm.Core" Version="1.0.0"/>
