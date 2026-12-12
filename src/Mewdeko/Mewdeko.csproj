@@ -5,7 +5,7 @@
     <LangVersion>default</LangVersion>
     <RunWorkingDirectory>$(MSBuildProjectDirectory)</RunWorkingDirectory>
     <OutputType>exe</OutputType>
-    <RuntimeIdentifiers>win-x86;win-x64;linux-x64;linux-arm</RuntimeIdentifiers>
+    <RuntimeIdentifiers>win-x86;win-x64;linux-x64;linux-arm64;linux-arm;osx-arm64;osx-x64</RuntimeIdentifiers>
     <Nullable>annotations</Nullable>
     <EnablePreviewFeatures>True</EnablePreviewFeatures>
     <ApplicationIcon>Mewdeko.ico</ApplicationIcon>
@@ -41,47 +41,47 @@
   <ItemGroup>
     <PackageReference Include="Claudia" Version="1.3.2"/>
     <PackageReference Include="dbup-postgresql" Version="7.0.1"/>
-    <PackageReference Include="Discord.Net.WebSocket" Version="3.20.1"/>
-    <PackageReference Include="Discord.Net.Rest" Version="3.20.1"/>
-    <PackageReference Include="Discord.Net.Webhook" Version="3.20.1"/>
-    <PackageReference Include="Discord.Net.Interactions" Version="3.20.1"/>
-    <PackageReference Include="Discord.Net.Commands" Version="3.20.1"/>
+    <PackageReference Include="Discord.Net.WebSocket" Version="3.20.2"/>
+    <PackageReference Include="Discord.Net.Rest" Version="3.20.2"/>
+    <PackageReference Include="Discord.Net.Webhook" Version="3.20.2"/>
+    <PackageReference Include="Discord.Net.Interactions" Version="3.20.2"/>
+    <PackageReference Include="Discord.Net.Commands" Version="3.20.2"/>
     <PackageReference Include="Discord.Addons.Hosting" Version="6.1.0"/>
     <PackageReference Include="Figgle.Fonts" Version="0.6.6"/>
     <PackageReference Include="FluentMigrator" Version="8.0.1"/>
     <PackageReference Include="Google.Cloud.Vision.V1" Version="3.8.0"/>
     <PackageReference Include="GroqApiLibrary" Version="2.5.0"/>
-    <PackageReference Include="HarfBuzzSharp" Version="14.2.1.301"/>
-    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.2.1.301"/>
-    <PackageReference Include="HtmlAgilityPack" Version="1.13.0"/>
+    <PackageReference Include="HarfBuzzSharp" Version="14.2.1.400"/>
+    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="14.2.1.400"/>
+    <PackageReference Include="HtmlAgilityPack" Version="1.13.1"/>
     <PackageReference Include="IF.Lastfm.Core" Version="1.0.0"/>
     <PackageReference Include="Inflatable.Lastfm" Version="1.2.0"/>
     <PackageReference Include="LibGit2Sharp" Version="0.32.0"/>
-    <PackageReference Include="linq2db" Version="6.5.0"/>
+    <PackageReference Include="linq2db" Version="6.5.1"/>
     <PackageReference Include="MathNet.Symbolics" Version="0.25.0"/>
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.12"/>
-    <PackageReference Include="Microsoft.IO.RecyclableMemoryStream" Version="3.0.1"/>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.16"/>
+    <PackageReference Include="Microsoft.IO.RecyclableMemoryStream" Version="4.0.1"/>
     <PackageReference Include="morelinq" Version="4.4.0"/>
     <PackageReference Include="Npgsql" Version="10.0.3"/>
-    <PackageReference Include="OpenAI" Version="2.14.0"/>
+    <PackageReference Include="OpenAI" Version="2.15.0"/>
     <PackageReference Include="OxyPlot.Core" Version="2.2.0"/>
     <PackageReference Include="OxyPlot.SkiaSharp" Version="2.2.0"/>
     <PackageReference Include="PdqHash" Version="1.1.0"/>
-    <PackageReference Include="Polly" Version="8.8.0"/>
+    <PackageReference Include="Polly" Version="8.9.1"/>
     <PackageReference Include="prometheus-net.AspNetCore" Version="8.2.1"/>
     <PackageReference Include="RabbitMQ.Client" Version="7.2.2"/>
-    <PackageReference Include="Sentry.AspNetCore" Version="6.12.0"/>
-    <PackageReference Include="Sentry.Serilog" Version="6.12.0"/>
+    <PackageReference Include="Sentry.AspNetCore" Version="6.13.0"/>
+    <PackageReference Include="Sentry.Serilog" Version="6.13.0"/>
     <PackageReference Include="Serilog.AspNetCore" Version="10.0.0"/>
-    <PackageReference Include="System.ServiceProcess.ServiceController" Version="10.0.12"/>
+    <PackageReference Include="System.ServiceProcess.ServiceController" Version="10.0.16"/>
     <PackageReference Include="ZiggyCreatures.FusionCache" Version="2.9.0"/>
   </ItemGroup>
 
 
   <ItemGroup>
-    <PackageReference Include="AngleSharp" Version="1.8.3"/>
+    <PackageReference Include="AngleSharp" Version="1.11.1"/>
     <PackageReference Include="Anilist4Net" Version="1.5.0"/>
-    <PackageReference Include="CodeHollow.FeedReader" Version="1.2.6"/>
+    <PackageReference Include="CodeHollow.FeedReader" Version="2.1.1"/>
     <PackageReference Include="CommandLineParser" Version="2.9.1"/>
     <PackageReference Include="CoreCLR-NCalc" Version="3.1.253"/>
     <PackageReference Include="Fergun.Interactive" Version="1.9.2"/>
@@ -89,23 +89,23 @@
     <PackageReference Include="Genius.NET" Version="4.0.1"/>
     <PackageReference Include="GScraper" Version="1.2.3"/>
     <PackageReference Include="GTranslate" Version="2.4.0"/>
-    <PackageReference Include="Html2Markdown" Version="8.1.0.22"/>
+    <PackageReference Include="Html2Markdown" Version="8.1.2.24"/>
     <PackageReference Include="Humanizer" Version="3.0.10"/>
     <PackageReference Include="JikanDotNet" Version="2.10.4"/>
-    <PackageReference Include="Google.Apis.YouTube.v3" Version="1.77.0.4284"/>
-    <PackageReference Include="Google.Apis.CustomSearchAPI.v1" Version="1.74.0.3520"/>
+    <PackageReference Include="Google.Apis.YouTube.v3" Version="1.79.0.4355"/>
+    <PackageReference Include="Google.Apis.CustomSearchAPI.v1" Version="1.78.0.3520"/>
     <PackageReference Include="Lavalink4NET.Discord.NET" Version="4.2.2"/>
     <PackageReference Include="Lavalink4NET.Integrations.Lavasearch" Version="4.2.2"/>
     <PackageReference Include="Lavalink4NET.Integrations.Lavasrc" Version="4.2.2"/>
     <PackageReference Include="LazyCache" Version="2.4.0"/>
     <PackageReference Include="MartineApiNet" Version="1.0.15"/>
     <PackageReference Include="MathNet.Numerics" Version="6.0.0-beta2"/>
-    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.0.0"/>
-    <PackageReference Include="Microsoft.CodeAnalysis.Common" Version="5.0.0"/>
-    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.0.0"/>
-    <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.0.0"/>
-    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="5.0.0"/>
-    <PackageReference Include="Microsoft.CodeAnalysis.Analyzers" Version="5.0.0">
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0"/>
+    <PackageReference Include="Microsoft.CodeAnalysis.Common" Version="5.12.0"/>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.12.0"/>
+    <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.12.0"/>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="5.12.0"/>
+    <PackageReference Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
@@ -115,20 +115,20 @@
     <PackageReference Include="Octokit" Version="14.0.0"/>
     <PackageReference Include="Otp.NET" Version="1.4.1"/>
     <PackageReference Include="PokeApiNet" Version="4.1.0"/>
-    <PackageReference Include="QRCoder" Version="1.8.0"/>
+    <PackageReference Include="QRCoder" Version="1.8.1"/>
     <PackageReference Include="Scrutor" Version="7.0.0"/>
-    <PackageReference Include="Serilog" Version="4.4.0"/>
-    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.1"/>
-    <PackageReference Include="Serilog.Sinks.Seq" Version="9.1.0"/>
+    <PackageReference Include="Serilog" Version="4.4.2"/>
+    <PackageReference Include="Serilog.Sinks.Console" Version="6.1.2"/>
+    <PackageReference Include="Serilog.Sinks.Seq" Version="9.2.0"/>
     <PackageReference Include="ServiceCollectionExtensions" Version="1.0.2"/>
-    <PackageReference Include="SkiaSharp" Version="4.153.1"/>
-    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.153.1"/>
+    <PackageReference Include="SkiaSharp" Version="4.154.0"/>
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.154.0"/>
     <PackageReference Include="SpotifyAPI.Web" Version="7.4.2"/>
     <PackageReference Include="SpotifyAPI.Web.Auth" Version="7.4.2"/>
-    <PackageReference Include="StackExchange.Redis" Version="3.3.1"/>
-    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3"/>
-    <PackageReference Include="System.Drawing.Common" Version="10.0.12"/>
-    <PackageReference Include="TwitchLib.Api" Version="3.10.2"/>
+    <PackageReference Include="StackExchange.Redis" Version="3.5.0"/>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.0"/>
+    <PackageReference Include="System.Drawing.Common" Version="10.0.16"/>
+    <PackageReference Include="TwitchLib.Api" Version="3.11.0"/>
     <PackageReference Include="VirusTotalNet" Version="2.2.0"/>
     <PackageReference Include="YamlDotNet" Version="18.1.0"/>
   </ItemGroup>
